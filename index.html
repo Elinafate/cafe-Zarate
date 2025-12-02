@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cafetería — Zarate</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --brand:#bd2b2b;
+      --dark:#1f1f1f;
+      --muted:#6b6b6b;
+      --bg:#faf7f5;
+      --card:#ffffff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Montserrat,system-ui,Arial,sans-serif;background:var(--bg);color:var(--dark);-webkit-font-smoothing:antialiased}
+    header{background:linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.12)), url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1400&q=60') center/cover no-repeat;color:white}
+    .nav{display:flex;justify-content:space-between;align-items:center;padding:18px 28px}
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo .mark{width:46px;height:46px;border-radius:8px;background:var(--card);display:flex;align-items:center;justify-content:center;color:var(--brand);font-weight:700}
+    nav ul{list-style:none;margin:0;padding:0;display:flex;gap:18px}
+    nav a{color:white;text-decoration:none;font-weight:600}
+    .cta{background:white;color:var(--brand);padding:10px 14px;border-radius:8px;font-weight:700;text-decoration:none}
+
+    .hero{padding:80px 28px 64px;display:grid;grid-template-columns:1fr;gap:32px}
+    .hero-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center}
+    h1{font-family:'Playfair Display', serif;font-size:40px;margin:0 0 12px}
+    p.lead{margin:0 0 18px;color:rgba(255,255,255,0.95);font-weight:500}
+    .search-card{background:rgba(255,255,255,0.95);padding:18px;border-radius:12px;color:var(--dark);box-shadow:0 6px 20px rgba(0,0,0,0.12)}
+    .search-card h3{margin:0 0 8px;font-size:18px}
+    .search-card input, .search-card select{width:100%;padding:12px;border-radius:8px;border:1px solid #eee;margin-bottom:10px}
+    .btn-primary{background:var(--brand);color:white;border:none;padding:12px 16px;border-radius:10px;font-weight:700;cursor:pointer}
+
+    main{max-width:1200px;margin:36px auto;padding:0 18px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(15,15,15,0.06)}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:8px;margin-bottom:12px}
+    .card h4{margin:0 0 8px}
+    .price{color:var(--brand);font-weight:700}
+
+    .section-title{display:flex;justify-content:space-between;align-items:center;margin:18px 0}
+    .kicker{color:var(--muted);font-weight:600}
+
+    footer{background:#111;padding:28px;color:#ddd;margin-top:32px}
+    footer .wrap{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:18px}
+    footer a{color:#fff;text-decoration:none}
+
+    @media (max-width:900px){
+      .hero-inner{grid-template-columns:1fr}
+      h1{font-size:32px}
+      .logo .mark{width:40px;height:40px}
+    }
+
+    /* small helpers */
+    .muted{color:var(--muted)}
+    .flex{display:flex;gap:12px;align-items:center}
+    .pill{padding:6px 10px;border-radius:999px;background:#fff6f6;color:var(--brand);font-weight:700}
+    form .row{display:flex;gap:8px}
+    form .row .col{flex:1}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="logo">
+        <div class="mark">C</div>
+        <div>
+          <div style="font-weight:700">Cafetería &mdash; Tu Marca</div>
+          <div style="font-size:12px;color:rgba(255,255,255,0.85)">Calidad, sabor y servicio</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#menu">Menú</a></li>
+          <li><a href="#promos">Promociones</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+          <li><a href="#contacto" class="cta">Contáctanos</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="hero">
+      <div class="hero-inner">
+        <div>
+          <h1>Bienvenido a <span style="color:var(--brand)">Cafetería Zarate</span></h1>
+          <p class="lead">Café de origen seleccionado, panadería fresca y un ambiente cómodo para trabajar o relajarte. Abierto todos los días.</p>
+          <div class="flex" style="gap:14px;margin-top:8px">
+            <a class="btn-primary" href="#menu">Explorar Menú</a>
+            <a class="pill" href="#promos">Promociones</a>
+          </div>
+
+          <section style="margin-top:22px">
+            <h3 class="muted">Nuestros valores</h3>
+            <div style="display:flex;gap:12px;margin-top:8px">
+              <div class="card" style="padding:12px;flex:1">
+                <strong>Sabor auténtico</strong>
+                <p class="muted" style="margin:6px 0 0;font-size:13px">Selección de granos y tueste local</p>
+              </div>
+              <div class="card" style="padding:12px;flex:1">
+                <strong>Panadería diaria</strong>
+                <p class="muted" style="margin:6px 0 0;font-size:13px">Recetas horneadas cada mañana</p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <aside class="search-card" aria-labelledby="find">
+          <h3 id="find">Busca tu pedido</h3>
+          <p class="muted">Encuentra productos, haz reservas o solicita para llevar</p>
+          <form onsubmit="event.preventDefault();alert('Solicitud enviada (demo)')">
+            <input type="search" placeholder="¿Qué quieres? e.j. café latte" aria-label="Buscar producto">
+            <select aria-label="Sucursal">
+              <option>Sucursal Centro</option>
+              <option>Sucursal Norte</option>
+            </select>
+            <button class="btn-primary" type="submit">Buscar</button>
+          </form>
+          <div style="margin-top:12px;font-size:13px;color:#333">Horario: Lun-Dom 7:00 - 21:00</div>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="menu">
+      <div class="section-title">
+        <div>
+          <div class="kicker">Menú destacado</div>
+          <h2 style="margin:6px 0 0">Bebidas y antojos</h2>
+        </div>
+        <a href="#menu" class="muted">Ver todo</a>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=60" alt="Café latte">
+          <h4>Café Latte</h4>
+          <p class="muted">Espresso con leche espumada, opción de leches vegetales.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px">
+            <div class="price">$45 MXN</div>
+            <button class="btn-primary">Ordenar</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="muffin.jpg" alt="Muffin">
+          <h4>Muffin de arándanos</h4>
+          <p class="muted">Horneado diario, textura húmeda y esponjosa.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px">
+            <div class="price">$35 MXN</div>
+            <button class="btn-primary">Ordenar</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="sandwich.jpg" alt="Sándwich">
+          <h4>Sándwich artesanal</h4>
+          <p class="muted">Pan recién horneado, ingredientes locales.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px">
+            <div class="price">$85 MXN</div>
+            <button class="btn-primary">Ordenar</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images.jpg" alt="Combo">
+          <h4>Combo desayuno</h4>
+          <p class="muted">Bebida + pan dulce a precio especial.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px">
+            <div class="price">$99 MXN</div>
+            <button class="btn-primary">Ordenar</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="promos" style="margin-top:28px">
+      <div class="section-title">
+        <div>
+          <div class="kicker">Promociones</div>
+          <h2 style="margin:6px 0 0">Ofertas del mes</h2>
+        </div>
+        <a href="#promos" class="muted">Ver promociones</a>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h4>2x1 en bebidas grandes</h4>
+          <p class="muted">Todos los martes en sucursal Centro.</p>
+        </div>
+        <div class="card">
+          <h4>Descuento estudiantil</h4>
+          <p class="muted">-10% presentando credencial vigente.</p>
+        </div>
+        <div class="card">
+          <h4>Tarjeta de fidelidad</h4>
+          <p class="muted">Compra 9 cafés y el 10º es gratis.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ubicacion" style="margin-top:28px">
+      <div class="section-title">
+        <div>
+          <div class="kicker">Visítanos</div>
+          <h2 style="margin:6px 0 0">Encuentra la sucursal más cercana</h2>
+        </div>
+      </div>
+
+      <div class="card" style="display:flex;gap:18px;align-items:center">
+        <div style="flex:1">
+          <h4>Sucursal Centro</h4>
+          <p class="muted">Av. Principal 123, Centro. Horario: 7:00 - 21:00</p>
+          <a href="#" class="muted">Ver en mapa</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?auto=format&fit=crop&w=600&q=60" alt="mapa" style="width:260px;border-radius:8px;object-fit:cover">
+      </div>
+    </section>
+
+    <section id="contacto" style="margin-top:28px">
+      <div class="section-title">
+        <div>
+          <div class="kicker">Contacto</div>
+          <h2 style="margin:6px 0 0">Reserva o escríbenos</h2>
+        </div>
+      </div>
+
+      <div class="grid">
+        <form class="card" onsubmit="event.preventDefault();alert('Gracias — formulario demo enviado')">
+          <label class="muted">Nombre</label>
+          <input required placeholder="Tu nombre">
+
+          <label class="muted">Teléfono o correo</label>
+          <input required placeholder="ej. 9611234567 o correo@ejemplo.com">
+
+          <label class="muted">Mensaje</label>
+          <textarea rows="4" placeholder="¿En qué te ayudamos?"></textarea>
+
+          <div style="display:flex;justify-content:flex-end;margin-top:8px">
+            <button class="btn-primary" type="submit">Enviar</button>
+          </div>
+        </form>
+
+        <div class="card">
+          <h4>Horarios</h4>
+          <p class="muted">Lun-Dom 7:00 - 21:00</p>
+          <h4 style="margin-top:12px">Teléfono</h4>
+          <p class="muted">+52 961 150 3614</p>
+          <h4 style="margin-top:12px">Redes</h4>
+          <p class="muted">@tucafeteria (Instagram / Facebook)</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div style="flex:1">
+        <strong>Cafetería Zarate</strong>
+        <div class="muted" style="margin-top:6px">Dirección breve • Tel: +52 961 150 3614</div>
+      </div>
+      <div style="display:flex;gap:18px;align-items:center">
+        <a href="#">Aviso de privacidad</a>
+        <a href="#">Términos</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
